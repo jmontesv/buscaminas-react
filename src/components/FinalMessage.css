@@ -1,0 +1,54 @@
+/* Fondo semitransparente que cubre toda la pantalla */
+.message-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.95) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  pointer-events: all; /* bloquea clics en el tablero */
+}
+
+.message {
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 12px;
+  font-weight: 800;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 30px 50px;
+  border-radius: 20px;
+  background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0.05) 100%);
+  box-shadow: 0 0 50px rgba(255,255,255,0.2);
+  animation: escalar 1.5s ease-in-out forwards;
+  transform: scale(0);
+}
+
+.message.win {
+  background: radial-gradient(circle, rgba(0,255,120,0.3) 0%, rgba(0,100,50,0.3) 100%);
+  text-shadow: 0 0 25px #00ff99, 0 0 60px #00ff99;
+}
+
+.message.loss {
+  background: radial-gradient(circle, rgba(255,60,60,0.3) 0%, rgba(120,0,0,0.4) 100%);
+  text-shadow: 0 0 25px #ff4c4c, 0 0 60px #ff1a1a;
+}
+
+
+@keyframes escalar {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,40 @@
+.btn {
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn:disabled {
+  background: #bdbdbd;
+  color: #666;
+  cursor: not-allowed;
+}
+
+button.btn-primary {
+  width: max-content;
+  border: none;
+  background-color: rgb(94, 94, 236);
+  color: white;
+  font-weight: bold;
+  padding: 6px 20px;
+  transition: all .3s
+}
+
+button.btn-primary:hover {
+  background-color: rgb(20, 62, 139);
+}
+
+button.btn-secondary {
+  margin-top: 5px;
+  padding: 10px;
+  background: linear-gradient(90deg, #78ffcc, #4be0ff);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+button.btn-secondary:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 0 12px rgba(120, 255, 204, 0.7);
+}

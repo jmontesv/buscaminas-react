@@ -1,0 +1,8 @@
+#board {
+  display: grid;
+  gap: 2px;
+  background-color: #7c7c7c;
+  padding: 6px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
